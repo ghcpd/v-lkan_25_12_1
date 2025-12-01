@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "total_samples": 50,
+    "conflict_samples": 7,
+    "non_conflict_samples": 43,
+    "conflict_rate": 0.14,
+    "average_confidence": 0.9567
+  },
+  "conflict_analysis": {
+    "main_reasons": {
+      "Text mentions multiple aspects: bug, payment": 4,
+      "Text contains contrasting information (e.g., 'but', 'however')": 4,
+      "Text is brief and lacks context": 4,
+      "Text contains ambiguous language": 1,
+      "Text mentions multiple aspects: bug, subscription": 2,
+      "Text mentions multiple aspects: payment, account": 1
+    },
+    "most_common_intents_in_conflicts": {
+      "billing_issue": 8,
+      "bug_report": 7,
+      "subscription_issue": 3,
+      "account_issue": 3
+    }
+  },
+  "quality_metrics": {
+    "high_confidence_resolutions": 44,
+    "medium_confidence_resolutions": 6,
+    "low_confidence_resolutions": 0
+  }
+}
