@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "generated_at": "2025-12-01T13:14:44.880405",
+    "execution_time_seconds": 0.03
+  },
+  "summary": {
+    "total_tests": 22,
+    "passed": 22,
+    "failed": 0,
+    "errors": 0,
+    "success_rate": 100.0
+  },
+  "failures": [],
+  "errors": []
+}
