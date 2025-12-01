@@ -1,0 +1,12 @@
+{
+  "total_samples": 50,
+  "conflict_samples": 7,
+  "agreement_samples": 43,
+  "conflict_rate": 0.14,
+  "average_confidence_all": 0.9967,
+  "average_confidence_conflicts": 0.9762,
+  "conflict_reasons_distribution": {
+    "The text contains contradictory or contrasting elements (e": 4,
+    "The text mentions multiple aspects or issues, making it difficult to assign a single primary label": 3
+  }
+}
